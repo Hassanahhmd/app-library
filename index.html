@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Scape Library</title>
+<script>
+  // "/" opens the phone app; any other path keeps its own path on the server.
+  (function () {
+    var server = "https://eng-hassan-lasheen.kitchenforge.workers.dev";
+    var path = location.pathname === "/" || location.pathname === "/index.html" ? "/m" : location.pathname;
+    location.replace(server + path + location.search + location.hash);
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://eng-hassan-lasheen.kitchenforge.workers.dev/m"></noscript>
+</head>
+<body>
+<p><a href="https://eng-hassan-lasheen.kitchenforge.workers.dev/m">افتح تطبيق المكتبة</a></p>
+</body>
+</html>
