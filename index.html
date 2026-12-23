@@ -9,10 +9,11 @@
   (function () {
     var server = "https://eng-hassan-lasheen.kitchenforge.workers.dev";
     var path = location.pathname === "/" || location.pathname === "/index.html" ? "/m" : location.pathname;
-    location.replace(server + path + location.search + location.hash);
+    var query = location.search ? location.search + "&old=1" : "?old=1";
+    location.replace(server + path + query + location.hash);
   })();
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=https://eng-hassan-lasheen.kitchenforge.workers.dev/m"></noscript>
+<noscript><meta http-equiv="refresh" content="0; url=https://eng-hassan-lasheen.kitchenforge.workers.dev/m?old=1"></noscript>
 </head>
 <body>
 <p><a href="https://eng-hassan-lasheen.kitchenforge.workers.dev/m">افتح تطبيق المكتبة</a></p>
